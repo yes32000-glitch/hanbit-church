@@ -151,14 +151,22 @@ img {
 }
 
 .brand-mark {
-  width: 30px;
-  height: 30px;
-  border-radius: 8px;
-  background: var(--primary);
-  color: var(--primary-ink);
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
+  background: #FFDE59;
+  box-shadow: 0 2px 6px rgba(34, 59, 45, 0.14);
+}
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .nav {
@@ -886,9 +894,7 @@ footer {
   <div class="topbar-inner">
     <a href="#top" class="brand">
       <span class="brand-mark" aria-hidden="true">
-        <svg width="18" height="18" viewBox="0 0 24 24">
-          <path d="M12 4.5v15M6.5 10h11" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
-        </svg>
+        <img src="icons/logo-mark.png" alt="한빛교회 로고" width="32" height="32">
       </span>
       한빛교회
     </a>
