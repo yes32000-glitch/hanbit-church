@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>한빛교회 | 한빛공유공간 · 건빵 한 봉지 (신촌 · 담임목사 한미연)</title>
+<meta name="description" content="서울 서대문구 신촌 한빛교회 공식 홈페이지. 세대통합 주일예배 오전 11시, 한빛공유공간, 건빵전도와 격주 수요일 라이브 건빵한봉지, 후원 계좌 및 오시는 길을 안내합니다.">
+<meta name="keywords" content="한빛교회, 신촌 한빛교회, 한미연 목사, 한빛공유공간, 건빵전도, 건빵한봉지, 서대문구 교회, 영등포순복음한빛교회">
+<link rel="canonical" href="https://yes32000-glitch.github.io/hanbit-church/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="한빛교회 | 한빛공유공간 · 건빵 한 봉지">
+<meta property="og:description" content="말씀과 치유, 다음 세대를 향한 한빛교회. 주일예배 오전 11시 · 서울 서대문구 연세로5가길 20 지하1층">
+<meta property="og:url" content="https://yes32000-glitch.github.io/hanbit-church/">
+<meta property="og:image" content="https://yes32000-glitch.github.io/hanbit-church/profile.jpg">
+
+<!-- Web Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Church",
+  "name": "한빛교회",
+  "alternateName": ["신촌 한빛교회", "한빛공유공간"],
+  "url": "https://yes32000-glitch.github.io/hanbit-church/",
+  "telephone": "+82-2-2068-0691",
+  "foundingDate": "2019-09-21",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "연세로5가길 20 지하1층",
+    "addressLocality": "서대문구",
+    "addressRegion": "서울특별시",
+    "addressCountry": "KR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 37.557405,
+    "longitude": 126.935611
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "11:00",
+      "closes": "13:00"
+    }
+  ],
+  "sameAs": [
+    "https://m.blog.naver.com/miyoun0691",
+    "https://www.instagram.com/miyoun0691",
+    "https://www.facebook.com/miyoun0691"
+  ]
+}
+</script>
+
+<style>
+:root {
+  --bg: #F6F3EC;
+  --surface: #FFFDF9;
+  --surface-alt: #ECE7DC;
+  --ink: #1F241F;
+  --ink-muted: #555D54;
+  --primary: #284231;
+  --primary-ink: #F7F4EE;
+  --accent: #9E6F32;
+  --accent-soft: #EFE5D3;
+  --border: #DDD6C8;
+  --shadow: 0 2px 10px rgba(31, 36, 31, 0.06);
+  --radius: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141915;
+    --surface: #1C231D;
+    --surface-alt: #242C25;
+    --ink: #EDE9E0;
+    --ink-muted: #B0B7AD;
+    --primary: #8EB396;
+    --primary-ink: #121813;
+    --accent: #D4A96A;
+    --accent-soft: #2D261C;
+    --border: #313B32;
+    --shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.65;
+  font-size: 16px;
+  padding-bottom: calc(48px + env(safe-area-inset-bottom));
+}
+
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 18px;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding-top: env(safe-area-inset-top);
+}
+
+.topbar-inner {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+  font-family: "Hahmlet", serif;
+  font-weight: 700;
+  font-size: 18px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.nav {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  min-width: 0;
+  scrollbar-width: none;
+}
+
+.nav::-webkit-scrollbar { display: none; }
+
+.nav a {
+  text-decoration: none;
+  color: var(--ink-muted);
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.nav a:hover, .nav a:active {
+  background: var(--surface-alt);
+  color: var(--ink);
+}
+
+.hero {
+  padding: 36px 0 28px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+@media (min-width: 680px) {
+  .hero {
+    padding: 48px 0 36px;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 36px;
+  }
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  font-family: "Hahmlet", serif;
+  font-size: clamp(30px, 6vw, 42px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.hero-sub {
+  font-size: 16.5px;
+  color: var(--ink-muted);
+  margin-bottom: 20px;
+  max-width: 48ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.15s, background 0.15s;
+}
+
+.btn:active { transform: scale(0.98); }
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-ink);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+.hero-portrait {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 680px) {
+  .hero-portrait {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 18px;
+  }
+}
+
+.hero-portrait img {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 20%;
+  flex-shrink: 0;
+  border: 2px solid var(--border);
+}
+
+@media (min-width: 680px) {
+  .hero-portrait img { width: 112px; height: 112px; }
+}
+
+.pastor-name {
+  font-family: "Hahmlet", serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.pastor-cred {
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+section {
+  padding: 32px 0;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 64px;
+}
+
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.sec-head h2 {
+  font-family: "Hahmlet", serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.015em;
+}
+
+.sec-head a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.bio-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-top: 6px;
+}
+
+@media (min-width: 640px) {
+  .bio-list {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 24px;
+  }
+}
+
+.bio-item { font-size: 15px; color: var(--ink); }
+.bio-item strong { color: var(--primary); font-weight: 700; margin-right: 6px; }
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 660px) {
+  .grid-2 { grid-template-columns: 1fr 1fr; gap: 16px; }
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow);
+}
+
+.panel h3 {
+  font-family: "Hahmlet", serif;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.panel p { font-size: 15px; color: var(--ink-muted); }
+
+.meta-tag {
+  display: inline-block;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.schedule-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: 98px 1fr;
+  gap: 12px;
+  align-items: start;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.sch-date {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 1.4;
+}
+
+.sch-body strong {
+  display: block;
+  font-size: 15.5px;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.sch-body span { font-size: 14px; color: var(--ink-muted); }
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.post-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 18px;
+  text-decoration: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--border);
+  transition: background 0.15s;
+}
+
+.post-item:last-child { border-bottom: none; }
+.post-item:hover, .post-item:active { background: var(--surface-alt); }
+
+.post-date {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12.5px;
+  color: var(--accent);
+}
+
+.post-title {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.channel-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.account-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow);
+}
+
+.account-bank {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 2px;
+}
+
+.account-num {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.copy-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.copy-btn.copied {
+  background: var(--primary);
+  color: var(--primary-ink);
+  border-color: var(--primary);
+}
+
+.holder-note {
+  margin-top: 12px;
+  font-size: 15px;
+  color: var(--ink-muted);
+}
+
+.holder-note strong { color: var(--ink); }
+
+.prayer-box {
+  margin-top: 18px;
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+
+.prayer-box h3 {
+  font-family: "Hahmlet", serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.prayer-box ol {
+  padding-left: 20px;
+  font-size: 15px;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.info-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.info-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  display: block;
+}
+
+.info-value {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+footer {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 13.5px;
+  color: var(--ink-muted);
+  text-align: center;
+  line-height: 1.6;
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#top" class="brand">
+      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2.5" y="2.5" width="19" height="19" rx="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="6.5" cy="6.5" r="1" fill="currentColor"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+        <circle cx="6.5" cy="17.5" r="1" fill="currentColor"/>
+        <circle cx="17.5" cy="17.5" r="1" fill="currentColor"/>
+        <path d="M12 6.5v11M7.5 11h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      한빛교회
+    </a>
+    <nav class="nav" aria-label="메뉴">
+      <a href="#about">교회·목회자</a>
+      <a href="#gunbbang">건빵존</a>
+      <a href="#posts">최근 포스팅</a>
+      <a href="#support">후원 안내</a>
+      <a href="#visit">오시는 길</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <div class="hero">
+    <div>
+      <div class="hero-badge">한빛공유공간 · 건빵 한 봉지</div>
+      <h1>말씀과 치유, 다음 세대를 향한 한빛교회</h1>
+      <p class="hero-sub">건빵 한 봉지로 시작된 등굣길·캠퍼스 전도 이야기와 한빛공유공간의 소식을 전합니다.</p>
+      <div class="hero-actions">
+        <a href="#support" class="btn btn-primary">후원 계좌 보기</a>
+        <a href="https://m.blog.naver.com/miyoun0691" class="btn btn-outline" target="_blank" rel="noopener">네이버 블로그</a>
+      </div>
+    </div>
+    <aside class="hero-portrait">
+      <img src="profile.jpg" alt="한미연 담임목사">
+      <div>
+        <div class="pastor-name">한미연 담임목사</div>
+        <div class="pastor-cred">아신대(B.A) · 한세대학원 Ph.D<br>『건빵전도일기』 · 『버텨줘서 고마워』</div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about">
+    <div class="sec-head">
+      <h2>교회와 담임목사 소개</h2>
+    </div>
+    <div class="bio-list">
+      <div class="bio-item"><strong>교회 창립</strong> 2019년 9월 21일</div>
+      <div class="bio-item"><strong>방송 출연</strong> CBS 새롭게하소서, 노컷뉴스, 더콜링, C채널</div>
+      <div class="bio-item"><strong>저서</strong> 『버텨줘서 고마워』, 『건빵전도일기』 (세움북스)</div>
+      <div class="bio-item"><strong>연재·기고</strong> 『월간치유』, 『월간목회』 (2025·2026년)</div>
+      <div class="bio-item"><strong>강사 활동</strong> 다니엘기도회(순복음원당교회), 건빵전도 세미나(새문안교회 등)</div>
+      <div class="bio-item"><strong>협력·후원 기관</strong> 스탠드그라운드(나도움 목사), AL미니스트리(정민교 목사), 치유잡지(최윤희 목사)</div>
+    </div>
+    <div class="prayer-box">
+      <h3>섬기는 분들</h3>
+      <p style="font-size:15px;color:var(--ink);line-height:1.8;">
+        <strong>담임목사</strong> 한미연 &nbsp;·&nbsp; <strong>협동장로</strong> 송소안 &nbsp;·&nbsp; <strong>사역간사</strong> 한겨레 &nbsp;·&nbsp; <strong>안수집사</strong> 김환성
+      </p>
+    </div>
+  </section>
+
+  <section id="gunbbang">
+    <div class="sec-head">
+      <h2>건빵존</h2>
+      <a href="https://blog.naver.com/miyoun0691/224461889230" target="_blank" rel="noopener">라인업 글 보기 →</a>
+    </div>
+    <div class="grid-2">
+      <div class="panel">
+        <span class="meta-tag">다음세대 전도 · 겨울방학</span>
+        <h3>등굣길·캠퍼스 건빵 전도</h3>
+        <p>말씀 카드를 붙인 건빵 한 봉지로 청소년과 청년들을 만납니다. 등굣길 전도는 <strong>매주 화요일 오전 7:50</strong>, 대학캠퍼스 전도는 <strong>매주 목요일 오후 2:30</strong>에 진행합니다. (현재 겨울방학)</p>
+      </div>
+      <div class="panel">
+        <span class="meta-tag">격주 수요일 오후 7시</span>
+        <h3>한미연의 건빵한봉지 Live</h3>
+        <p>사역자와 성도들의 이야기를 나누는 라이브 방송입니다. 2026년 12월 23일(수) 오후 7시 서진교 목사 출연으로 올해를 마치고, 1월 휴방 후 2월에 재개합니다.</p>
+      </div>
+    </div>
+
+    <div class="schedule-list">
+      <div class="schedule-row">
+        <div class="sch-date">2026.12.23<br>수 19:00</div>
+        <div class="sch-body">
+          <strong>건빵한봉지 라이브 — 서진교 목사(작은예수선교회 대표)</strong>
+          <span>2026년 마지막 방송 (1월 휴방, 2월 재개 예정)</span>
+        </div>
+      </div>
+      <div class="schedule-row">
+        <div class="sch-date">2026.12.25<br>금 11:00</div>
+        <div class="sch-body">
+          <strong>한빛교회 성탄예배</strong>
+          <span>한빛교회 본당 · 예배 후 함께 식사</span>
+        </div>
+      </div>
+      <div class="schedule-row">
+        <div class="sch-date">2026.12.31<br>목 23:40</div>
+        <div class="sch-body">
+          <strong>송구영신예배</strong>
+          <span>한빛교회 본당</span>
+        </div>
+      </div>
+      <div class="schedule-row">
+        <div class="sch-date">2027.01 말<br>방송 예정</div>
+        <div class="sch-body">
+          <strong>CBS 〈더 콜링〉 후속 보도 방영</strong>
+          <span>한빛교회 건빵전도 촬영분 (정확한 날짜 추후 공지)</span>
+        </div>
+      </div>
+      <div class="schedule-row">
+        <div class="sch-date">2027.01.25<br>월 저녁</div>
+        <div class="sch-body">
+          <strong>한빛공유공간 대관 — 민승기 원장님 × 세움북스 시니어 특강</strong>
+          <span>정확한 시간 추후 안내</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="posts">
+    <div class="sec-head">
+      <h2>최근 소식 · 블로그 포스팅</h2>
+      <a href="https://m.blog.naver.com/miyoun0691" target="_blank" rel="noopener">블로그 전체 보기 →</a>
+    </div>
+    <div class="post-list">
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224473654392" target="_blank" rel="noopener">
+        <span class="post-date">2026.11.13</span>
+        <span class="post-title">새한INT 인테리어 대림바스 사당점 박두용 대표 "빚진자에서 흘려보내는 자로"</span>
+      </a>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224472835658" target="_blank" rel="noopener">
+        <span class="post-date">2026.11.12</span>
+        <span class="post-title">관악고 청소년전도 학교전도 스카프아저씨처럼 — 서대문구 신촌 한빛교회</span>
+      </a>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224466132543" target="_blank" rel="noopener">
+        <span class="post-date">2026.11.08</span>
+        <span class="post-title">청년 대학생 거리전도 사거리 전도요령 (연세대 · 연세세브란스병원)</span>
+      </a>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224464052792" target="_blank" rel="noopener">
+        <span class="post-date">2026.11.04</span>
+        <span class="post-title">성지순례 토비아선교회 강신덕 목사 광야의길 '내향적인 그리스도인을 위한 사용설명서'</span>
+      </a>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224461889230" target="_blank" rel="noopener">
+        <span class="post-date">2026.11.03</span>
+        <span class="post-title">11-12월 출연자 라인업 — 박두용·박군오·성종현·김영민·서진교</span>
+      </a>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224458154542" target="_blank" rel="noopener">
+        <span class="post-date">2026.10.31</span>
+        <span class="post-title">공손히 받아가는 청년들이 늘어나다! 연세대 세브란스병원 사거리 복음 전도</span>
+      </a>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224441099844" target="_blank" rel="noopener">
+        <span class="post-date">2026.10.15</span>
+        <span class="post-title">고등학생의 헌금과 첫 기도요청 편지 받다 — 하나님의 일하심과 전도 현장</span>
+      </a>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224428465518" target="_blank" rel="noopener">
+        <span class="post-date">2026.10.01</span>
+        <span class="post-title">#캠퍼스건빵전도 #32회차 — 연세대 앞에서 만난 세계 청년들</span>
+      </a>
+    </div>
+    <div class="channel-row">
+      <a href="https://m.blog.naver.com/miyoun0691" class="btn btn-outline" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="https://www.instagram.com/miyoun0691" class="btn btn-outline" target="_blank" rel="noopener">인스타그램</a>
+      <a href="https://www.facebook.com/miyoun0691" class="btn btn-outline" target="_blank" rel="noopener">페이스북</a>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="sec-head">
+      <h2>후원 안내</h2>
+    </div>
+    <div class="grid-2">
+      <div class="account-card">
+        <div>
+          <div class="account-bank">농협</div>
+          <div class="account-num">351-1236-5720-93</div>
+        </div>
+        <button type="button" class="copy-btn" data-copy="351-1236-5720-93">복사</button>
+      </div>
+      <div class="account-card">
+        <div>
+          <div class="account-bank">국민은행</div>
+          <div class="account-num">895401-00-036860</div>
+        </div>
+        <button type="button" class="copy-btn" data-copy="895401-00-036860">복사</button>
+      </div>
+    </div>
+    <p class="holder-note">예금주: <strong>영등포(순)한빛교회</strong> (영등포순복음한빛교회)<br>예배 중 따로 헌금 시간이 없으니 출입구의 헌금함을 이용해 주세요.</p>
+
+    <div class="prayer-box">
+      <h3>교회를 위해 기도해 주세요</h3>
+      <ol>
+        <li>말씀과 치유, 회복이 나타나는 한빛교회가 되도록</li>
+        <li>건빵전도와 라방과 SNS를 통한 복음 사역에 선한 열매가 나타나도록</li>
+        <li>신촌의 죽어가는 영혼을 구원하게 하소서</li>
+        <li>담임목사님과 성도들의 건강과 성령충만을 위해</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="sec-head">
+      <h2>예배 · 오시는 길</h2>
+    </div>
+    <div class="schedule-list" style="margin-top:0;margin-bottom:16px;">
+      <div class="schedule-row">
+        <div class="sch-date">주일<br>오전 11:00</div>
+        <div class="sch-body">
+          <strong>세대통합 주일예배</strong>
+          <span>예배 후 GBS(소그룹성경반) 세대별 모임</span>
+        </div>
+      </div>
+      <div class="schedule-row">
+        <div class="sch-date">수요일(격주)<br>오후 7:00</div>
+        <div class="sch-body">
+          <strong>한미연의 건빵한봉지 Live</strong>
+          <span>온라인 라이브 방송</span>
+        </div>
+      </div>
+    </div>
+    <div class="info-rows">
+      <div class="info-row">
+        <div>
+          <span class="info-label">주소</span>
+          <span class="info-value">서울특별시 서대문구 연세로5가길 20 지하1층</span>
+        </div>
+        <button type="button" class="copy-btn" data-copy="서울특별시 서대문구 연세로5가길 20 지하1 한빛교회">주소 복사</button>
+      </div>
+      <div class="info-row">
+        <div>
+          <span class="info-label">주차 안내</span>
+          <span class="info-value" style="font-weight:500;font-size:14.5px;line-height:1.6;">현대백화점(지하2층 스타벅스·매트블랙 이용 시 2시간 무료), 연세대학교 정문 백양누리 주차장, 창천공영주차장</span>
+        </div>
+      </div>
+      <div class="info-row">
+        <div>
+          <span class="info-label">전화 · 문의</span>
+          <span class="info-value">02-2068-0691</span>
+        </div>
+        <a href="tel:02-2068-0691" class="btn btn-outline">전화 걸기</a>
+      </div>
+      <div class="info-row">
+        <div>
+          <span class="info-label">이메일</span>
+          <span class="info-value">yes3200@hanmail.net</span>
+        </div>
+        <a href="mailto:yes3200@hanmail.net" class="btn btn-outline">메일 보내기</a>
+      </div>
+    </div>
+
+    <div class="channel-row">
+      <a href="https://m.place.naver.com/place/1865696839/location" class="btn btn-primary" target="_blank" rel="noopener">네이버 지도로 열기</a>
+    </div>
+  </section>
+
+  <footer>
+    한빛교회 · 한빛공유공간 · 담임목사 한미연<br>
+    서울특별시 서대문구 연세로5가길 20 지하1층 · 02-2068-0691<br>
+    © 한빛교회. All rights reserved.
+  </footer>
+</main>
+
+<script>
+document.querySelectorAll('.copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const text = btn.getAttribute('data-copy');
+    const orig = btn.textContent;
+    const markDone = () => {
+      btn.textContent = '복사됨';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = orig;
+        btn.classList.remove('copied');
+      }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(markDone).catch(() => fallbackCopy(text, markDone));
+    } else {
+      fallbackCopy(text, markDone);
+    }
+  });
+});
+
+function fallbackCopy(text, done) {
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.focus();
+  ta.select();
+  try { document.execCommand('copy'); } catch (e) {}
+  document.body.removeChild(ta);
+  done();
+}
+</script>
+</body>
+</html>
