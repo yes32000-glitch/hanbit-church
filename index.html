@@ -107,6 +107,8 @@ body {
   color: var(--ink);
   line-height: 1.65;
   font-size: 16px;
+  word-break: keep-all;
+  overflow-wrap: break-word;
   padding-bottom: calc(48px + env(safe-area-inset-bottom));
 }
 
@@ -450,6 +452,22 @@ section {
 .post-item:last-child { border-bottom: none; }
 .post-item:hover, .post-item:active { background: var(--surface-alt); }
 
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.post-cat {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--primary);
+  background: var(--surface-alt);
+  padding: 2px 8px;
+  border-radius: 5px;
+}
+
 .post-date {
   font-family: "JetBrains Mono", monospace;
   font-size: 12.5px;
@@ -663,9 +681,9 @@ footer {
     </div>
     <div class="grid-2">
       <div class="panel">
-        <span class="meta-tag">다음세대 전도 · 겨울방학</span>
+        <span class="meta-tag">등굣길 200회 · 캠퍼스 40회</span>
         <h3>등굣길·캠퍼스 건빵 전도</h3>
-        <p>말씀 카드를 붙인 건빵 한 봉지로 청소년과 청년들을 만납니다. 등굣길 전도는 <strong>매주 화요일 오전 7:50</strong>, 대학캠퍼스 전도는 <strong>매주 목요일 오후 2:30</strong>에 진행합니다. (현재 겨울방학)</p>
+        <p>말씀 카드를 붙인 건빵 한 봉지로 청소년과 청년들을 만납니다. 등굣길 전도는 <strong>매주 화요일 오전 7:50</strong>(200회차), 대학캠퍼스 전도는 <strong>매주 목요일 오후 2:30</strong>(40회차)에 진행합니다. (현재 겨울방학)</p>
       </div>
       <div class="panel">
         <span class="meta-tag">격주 수요일 오후 7시</span>
@@ -715,45 +733,70 @@ footer {
 
   <section id="posts">
     <div class="sec-head">
-      <h2>최근 소식 · 블로그 포스팅</h2>
-      <a href="https://m.blog.naver.com/miyoun0691" target="_blank" rel="noopener">블로그 전체 보기 →</a>
+      <h2>최근 소식 · 교회 행사</h2>
+      <a href="https://m.blog.naver.com/PostList.naver?blogId=miyoun0691&categoryNo=48" target="_blank" rel="noopener">교회소식및행사 전체 →</a>
     </div>
     <div class="post-list">
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224473654392" target="_blank" rel="noopener">
-        <span class="post-date">2026.11.13</span>
-        <span class="post-title">새한INT 인테리어 대림바스 사당점 박두용 대표 "빚진자에서 흘려보내는 자로"</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224524944790" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.12.21</span>
+          <span class="post-cat">게스트일정</span>
+        </div>
+        <span class="post-title">&lt;한미연의 건빵한봉지&gt; 29회 성탄절 — 작은예수선교회 대표 서진교 목사 안내 포스터</span>
       </a>
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224472835658" target="_blank" rel="noopener">
-        <span class="post-date">2026.11.12</span>
-        <span class="post-title">관악고 청소년전도 학교전도 스카프아저씨처럼 — 서대문구 신촌 한빛교회</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224524868943" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.12.21</span>
+          <span class="post-cat">교회소식및행사</span>
+        </div>
+        <span class="post-title">신촌 한빛교회 주일이야기 — 내향인 청년 탁구의 재발견 (무인탁구장)</span>
       </a>
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224466132543" target="_blank" rel="noopener">
-        <span class="post-date">2026.11.08</span>
-        <span class="post-title">청년 대학생 거리전도 사거리 전도요령 (연세대 · 연세세브란스병원)</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224520585893" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.12.17</span>
+          <span class="post-cat">교회소식및행사</span>
+        </div>
+        <span class="post-title">CBS 더콜링 후속 보도 촬영｜영등포에서 신촌 한빛교회로 이어진 건빵전도</span>
       </a>
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224464052792" target="_blank" rel="noopener">
-        <span class="post-date">2026.11.04</span>
-        <span class="post-title">성지순례 토비아선교회 강신덕 목사 광야의길 '내향적인 그리스도인을 위한 사용설명서'</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224511718534" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.12.10</span>
+          <span class="post-cat">게스트일정</span>
+        </div>
+        <span class="post-title">펀펀힐링센터장 『정답없는 부모교육 그래도 걸어갑니다』 김혜경 작가님과의 만남</span>
       </a>
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224461889230" target="_blank" rel="noopener">
-        <span class="post-date">2026.11.03</span>
-        <span class="post-title">11-12월 출연자 라인업 — 박두용·박군오·성종현·김영민·서진교</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224510547277" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.12.10</span>
+          <span class="post-cat">방송리뷰</span>
+        </div>
+        <span class="post-title">&lt;건빵한봉지 리뷰 28회&gt; 일하는 목사님들의 현장 리얼스토리 (김영민·성종현 목사)</span>
       </a>
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224458154542" target="_blank" rel="noopener">
-        <span class="post-date">2026.10.31</span>
-        <span class="post-title">공손히 받아가는 청년들이 늘어나다! 연세대 세브란스병원 사거리 복음 전도</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224502909289" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.12.03</span>
+          <span class="post-cat">대학청년전도</span>
+        </div>
+        <span class="post-title">&lt;캠퍼스건빵전도 40회차&gt; 2학기 연세대 앞 신촌전도 마무리</span>
       </a>
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224441099844" target="_blank" rel="noopener">
-        <span class="post-date">2026.10.15</span>
-        <span class="post-title">고등학생의 헌금과 첫 기도요청 편지 받다 — 하나님의 일하심과 전도 현장</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224501157498" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.12.02</span>
+          <span class="post-cat">청소년전도</span>
+        </div>
+        <span class="post-title">&lt;등굣길건빵전도 200회차&gt; 복음 들고 나아가리 겨울방학</span>
       </a>
-      <a class="post-item" href="https://blog.naver.com/miyoun0691/224428465518" target="_blank" rel="noopener">
-        <span class="post-date">2026.10.01</span>
-        <span class="post-title">#캠퍼스건빵전도 #32회차 — 연세대 앞에서 만난 세계 청년들</span>
+      <a class="post-item" href="https://blog.naver.com/miyoun0691/224495569136" target="_blank" rel="noopener">
+        <div class="post-meta">
+          <span class="post-date">2026.11.28</span>
+          <span class="post-cat">교회소식및행사</span>
+        </div>
+        <span class="post-title">컵라면 나눔 완료 — 이웃섬김 작은교회 나눔 후원</span>
       </a>
     </div>
     <div class="channel-row">
       <a href="https://m.blog.naver.com/miyoun0691" class="btn btn-outline" target="_blank" rel="noopener">네이버 블로그</a>
+      <a href="https://www.youtube.com/@%ED%95%9C%EB%AF%B8%EC%97%B0%EC%9D%98%EA%B1%B4%EB%B9%B5%ED%95%9C%EB%B4%89%EC%A7%80" class="btn btn-outline" target="_blank" rel="noopener">유튜브 건빵한봉지</a>
       <a href="https://www.instagram.com/miyoun0691" class="btn btn-outline" target="_blank" rel="noopener">인스타그램</a>
       <a href="https://www.facebook.com/miyoun0691" class="btn btn-outline" target="_blank" rel="noopener">페이스북</a>
     </div>
