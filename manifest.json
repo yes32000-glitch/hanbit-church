@@ -1,0 +1,26 @@
+{
+  "name": "한빛교회",
+  "short_name": "한빛교회",
+  "description": "서울 서대문구 한빛교회 · 한빛공유공간 · 건빵 한 봉지 공식 앱",
+  "start_url": "/hanbit-church/",
+  "scope": "/hanbit-church/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#223B2D",
+  "background_color": "#FAF7F0",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

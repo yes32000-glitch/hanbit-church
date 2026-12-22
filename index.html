@@ -7,6 +7,12 @@
 <meta name="description" content="서울 서대문구 신촌 한빛교회 공식 홈페이지. 세대통합 주일예배 오전 11시, 한빛공유공간, 건빵전도와 격주 수요일 라이브 건빵한봉지, 후원 계좌 및 오시는 길을 안내합니다.">
 <meta name="keywords" content="한빛교회, 신촌 한빛교회, 한미연 목사, 한빛공유공간, 건빵전도, 건빵한봉지, 서대문구 교회, 영등포순복음한빛교회">
 <link rel="canonical" href="https://yes32000-glitch.github.io/hanbit-church/">
+<meta name="theme-color" content="#223B2D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="한빛교회">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -1261,6 +1267,12 @@ function fallbackCopy(text, done) {
   try { document.execCommand('copy'); } catch (e) {}
   document.body.removeChild(ta);
   done();
+}
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  });
 }
 </script>
 </body>
